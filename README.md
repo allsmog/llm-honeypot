@@ -1,10 +1,9 @@
 # llm-honeypot
 
-LLM-powered SSH honeypot — a fork of [Cowrie](https://github.com/cowrie/cowrie)
-whose interactive shell is driven by a pluggable LLM backend instead of a
-static command emulator. The point is threat intel: keep attackers engaged
-longer than a brittle emulator can, and capture the full command stream
-plus the model's responses for analysis.
+[![License BSD-3-Clause](https://img.shields.io/badge/license-BSD--3--Clause-blue)](LICENSE)
+[![Release](https://img.shields.io/github/v/release/allsmog/llm-honeypot)](https://github.com/allsmog/llm-honeypot/releases)
+
+LLM Honeypot is a [Cowrie](https://github.com/cowrie/cowrie) fork for SSH threat intelligence. A pluggable language model emulates the shell. Session logs preserve the incoming commands and model responses for analysis.
 
 **For production deployment** (VPS provisioning, systemd, log rotation,
 monitoring, cost estimation) see [`DEPLOY.md`](DEPLOY.md).
